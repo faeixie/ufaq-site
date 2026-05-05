@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Ufaq 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  text-align: center;
+  background: linear-gradient(to bottom right, #ffd6e0, #cde7ff);
+  overflow-x: hidden;
+}
+
+.hidden { display: none; }
+
+.container {
+  padding: 50px;
+}
+
+button {
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  background: #ff8fab;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff5c8a;
+}
+
+/* Bouquet */
+.bouquet {
+  font-size: 60px;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Letter style */
+.letter {
+  max-width: 700px;
+  margin: auto;
+  background: #fffaf0;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: left;
+  line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="container">
+  <h1>Hey Ufaq 💕</h1>
+  <p>I made something for you… do you want to see it? 🥺</p>
+
+  <button onclick="showYes()">YES 💖</button>
+  <button onclick="showNo()">NO 😢</button>
+</div>
+
+<!-- PAGE 2 (NO) -->
+<div id="page2" class="container hidden">
+  <h2>😳</h2>
+  <p>
+    (A very suspiciously cute bunny appears...) 🐰<br><br>
+    “Why did you click NO? 😤<br>
+    Try again… and this time you better say YES 💕”
+  </p>
+
+  <p style="font-size:50px;">🐰✨</p>
+
+  <button onclick="goBack()">Try Again 💖</button>
+</div>
+
+<!-- PAGE 3 (YES) -->
+<div id="page3" class="container hidden">
+  <div class="bouquet">💐</div>
+
+  <h2>For You, Ufaq 💌</h2>
+
+  <div class="letter">
+    <p>My dearest Ufaq,</p>
+
+    <p>
+    I don’t even know where to start, because no words ever feel enough for how much you mean to me.
+    But I’ll try anyway… because you deserve to hear it.
+    </p>
+
+    <p>
+    You are one of the most special people in my life. You make everything brighter just by existing.
+    The way you laugh, the way you talk, the way you understand me… it all means more than I can ever explain.
+    </p>
+
+    <p>
+    I’m so incredibly grateful for you. For your kindness, your presence, your support, and just YOU.
+    You’ve been there in ways that matter, and I carry that with me every single day.
+    </p>
+
+    <p>
+    I love you so, so, so, SO much more than anything in this world.
+    And I mean that with my whole heart.
+    </p>
+
+    <p>
+    No matter what happens, I hope you always remember how important you are to me.
+    You’re not just my bestie… you’re my favorite person 💖
+    </p>
+
+    <p>
+    Forever yours,<br>
+    💕
+    </p>
+  </div>
+</div>
+
+<script>
+function showNo() {
+  document.getElementById("page1").classList.add("hidden");
+  document.getElementById("page2").classList.remove("hidden");
+}
+
+function goBack() {
+  document.getElementById("page2").classList.add("hidden");
+  document.getElementById("page1").classList.remove("hidden");
+}
+
+function showYes() {
+  document.getElementById("page1").classList.add("hidden");
+  document.getElementById("page3").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
